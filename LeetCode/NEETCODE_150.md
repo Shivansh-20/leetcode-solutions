@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 11 / 150 (7.3%)
+- **Completed:** 12 / 150 (8.0%)
 
 ---
 
@@ -134,7 +134,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Coin Change](./Python/Medium/322. Coin Change/)
 - [ ] Maximum Product Subarray
 - [ ] Word Break
-- [ ] Longest Increasing Subsequence
+- [x] [Longest Increasing Subsequence](./Python/Medium/300. Longest Increasing Subsequence/)
 - [ ] Partition Equal Subset Sum
 
 ### 📂 2-D Dynamic Programming
