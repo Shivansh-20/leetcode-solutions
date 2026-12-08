@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 12 / 150 (8.0%)
+- **Completed:** 13 / 150 (8.7%)
 
 ---
 
@@ -133,7 +133,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Decode Ways
 - [x] [Coin Change](./Python/Medium/322. Coin Change/)
 - [ ] Maximum Product Subarray
-- [ ] Word Break
+- [x] [Word Break](./Python/Medium/139. Word Break/)
 - [x] [Longest Increasing Subsequence](./Python/Medium/300. Longest Increasing Subsequence/)
 - [ ] Partition Equal Subset Sum
 

@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 8 / 75 (10.7%)
+- **Completed:** 9 / 75 (12.0%)
 
 ---
 
@@ -33,7 +33,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Coin Change](./Python/Medium/322. Coin Change/)
 - [x] [Longest Increasing Subsequence](./Python/Medium/300. Longest Increasing Subsequence/)
 - [ ] Longest Common Subsequence
-- [ ] Word Break
+- [x] [Word Break](./Python/Medium/139. Word Break/)
 - [ ] Combination Sum
 - [x] [House Robber](./Python/Medium/198. House Robber/)
 - [x] [House Robber II](./Python/Medium/213. House Robber II/)

@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 10 / 100 (10.0%)
+- **Completed:** 11 / 100 (11.0%)
 
 ---
 
@@ -91,7 +91,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 ### 📂 Dynamic Programming
 - [x] [Climbing Stairs](./Python/Easy/70. Climbing Stairs/)
 - [x] [Coin Change](./Python/Medium/322. Coin Change/)
-- [ ] Word Break
+- [x] [Word Break](./Python/Medium/139. Word Break/)
 - [x] [Longest Increasing Subsequence](./Python/Medium/300. Longest Increasing Subsequence/)
 - [x] [House Robber](./Python/Medium/198. House Robber/)
 - [ ] Partition Equal Subset Sum
