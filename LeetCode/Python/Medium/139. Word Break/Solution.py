@@ -1,17 +1,18 @@
 class Solution:
     def wordBreak(self, s: str, wordDict: list[str]) -> bool:
+        wordDict = set(wordDict)
         memo = {}
-        wordset = set(wordDict) #fast lookup
         def helper(start):
-            if start == len(s):
-                return True
+            if start == len(s): #s is exhausted
+                return True        
             if start in memo:
                 return memo[start]
-            for end in range (start + 1, len(s) + 1):
-                if s[start:end] in wordset:
-                    if helper(end):
+            for word in wordDict: #why cheking dict not s
+                if s[start:start+len(word)] == word:
+                    if helper(start+len(word)): 
                         memo[start] = True
                         return True
             memo[start] = False
             return False
         return helper(0)
+        
