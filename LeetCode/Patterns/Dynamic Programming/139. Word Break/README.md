@@ -8,7 +8,7 @@
 Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
+- **Runtime:** 4 ms
 - **Memory:** 19.2 MB
 
 ---
