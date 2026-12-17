@@ -39,7 +39,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [House Robber II](./Python/Medium/213. House Robber II/)
 - [ ] Decode Ways
 - [ ] Unique Paths
-- [x] [Jump Game](./Python/Medium/Jump Game/)
+- [x] [Jump Game](./Python/Medium/55. Jump Game/)
 
 ### 📂 Graph
 - [ ] Clone Graph
