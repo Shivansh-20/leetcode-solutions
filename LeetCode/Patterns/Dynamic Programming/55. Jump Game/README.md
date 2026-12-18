@@ -8,7 +8,7 @@
 Array, Dynamic Programming, Greedy
 
 ### 🚀 Performance
-- **Runtime:** 68 ms
+- **Runtime:** 16 ms
 - **Memory:** 20.4 MB
 
 ---
