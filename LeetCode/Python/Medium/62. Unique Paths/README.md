@@ -8,8 +8,8 @@
 Math, Dynamic Programming, Combinatorics
 
 ### 🚀 Performance
-- **Runtime:** 2 ms
-- **Memory:** 20.1 MB
+- **Runtime:** 3 ms
+- **Memory:** 19.9 MB
 
 ---
 
