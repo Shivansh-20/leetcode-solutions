@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 12 / 100 (12.0%)
+- **Completed:** 13 / 100 (13.0%)
 
 ---
 
@@ -97,7 +97,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Partition Equal Subset Sum
 - [ ] Edit Distance
 - [x] [Unique Paths](./Python/Medium/62. Unique Paths/)
-- [ ] Minimum Path Sum
+- [x] [Minimum Path Sum](./Python/Medium/Minimum Path Sum/)
 - [ ] Target Sum
 - [ ] Unique Binary Search Trees
 - [ ] Best Time to Buy and Sell Stock
