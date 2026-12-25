@@ -97,7 +97,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Longest Increasing Subsequence](./Python/Medium/300. Longest Increasing Subsequence/)
 - [ ] Longest Common Subsequence
 - [ ] 01 Knapsack
-- [x] [Edit Distance](./Python/Medium/Edit Distance/)
+- [x] [Edit Distance](./Python/Medium/72. Edit Distance/)
 - [x] [Coin Change](./Python/Medium/322. Coin Change/)
 - [ ] Partition Equal Subset Sum
 

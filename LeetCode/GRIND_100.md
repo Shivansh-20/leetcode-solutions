@@ -95,7 +95,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Longest Increasing Subsequence](./Python/Medium/300. Longest Increasing Subsequence/)
 - [x] [House Robber](./Python/Medium/198. House Robber/)
 - [ ] Partition Equal Subset Sum
-- [x] [Edit Distance](./Python/Medium/Edit Distance/)
+- [x] [Edit Distance](./Python/Medium/72. Edit Distance/)
 - [x] [Unique Paths](./Python/Medium/62. Unique Paths/)
 - [x] [Minimum Path Sum](./Python/Medium/64. Minimum Path Sum/)
 - [ ] Target Sum
